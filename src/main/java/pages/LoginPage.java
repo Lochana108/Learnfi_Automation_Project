@@ -18,22 +18,40 @@ public class LoginPage {
     }
 
     @FindBy(xpath = "//input[@id='username']")
-    public WebElement emailEle;
+    public WebElement emailField;
 
     @FindBy(xpath = "//input[@id='password']")
-    public WebElement passwordEle;
+    public WebElement passwordField;
 
     @FindBy(xpath = "//button[normalize-space()='Continue']")
-    public WebElement continueBtn;
+    public WebElement continueButton;
+
+    @FindBy(xpath = "//button[@aria-label='Close and remind me later']")
+    public WebElement closeAndRemindMeLaterBtn;
+
+    public boolean isEmailFieldDisplayed() {
+        return actionDriver.isDisplayed(emailField);
+    }
+
+    public boolean isPasswordFieldDisplayed() {
+        return actionDriver.isDisplayed(passwordField);
+    }
+
+    public boolean isContinueButtonDisplayed() {
+        return actionDriver.isDisplayed(continueButton);
+    }
 
     public void enterEmail(String emailAddress){
-        actionDriver.setInputField(emailEle,emailAddress);
+        actionDriver.setInputField(emailField,emailAddress);
     }
     public void enterPassword(String password){
-        actionDriver.setInputField(passwordEle,password);
+        actionDriver.setInputField(passwordField,password);
     }
     public void clickContinueBtn(){
-        actionDriver.click(continueBtn);
+        actionDriver.click(continueButton);
+    }
+    public void clickCloseBtn(){
+        actionDriver.click(closeAndRemindMeLaterBtn);
     }
 
 }

@@ -7,9 +7,26 @@
         <listener class-name="utilities.extentReport.ExtentReportListnerManager"></listener>
     </listeners>
 
-    <test name="TC001_RegisterUserTest">
+<!--    <test name="TC001_RegisterUserTest">-->
+<!--        <classes>-->
+<!--            <class name="testCases.registration.TC001_RegisterUserTest" />-->
+<!--        </classes>-->
+<!--    </test>-->
+
+<!--    <test name="TC002_LoginTest">-->
+<!--        <classes>-->
+<!--            <class name="testCases.login.TC003_LoginTest" />-->
+<!--        </classes>-->
+<!--    </test>-->
+<!--    <test name="TC006_ProgramTest">-->
+<!--        <classes>-->
+<!--            <class name="testCases.Programs.TC006_ProgramSearchTest" />-->
+<!--        </classes>-->
+<!--    </test>-->
+
+    <test name="TC0014UserProfileTest">
         <classes>
-            <class name="testCases.registration.TC001_RegisterUserTest" />
+            <class name="testCases.profile.TC0014UserProfileTest" />
         </classes>
     </test>
 </suite>
